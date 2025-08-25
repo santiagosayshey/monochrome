@@ -1,9 +1,9 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 238,
-    "major": 5,
-    "minor": 5,
+    "build": 99,
+    "major": 4,
+    "minor": 0,
     "revision": 0
   },
   "properties": {
@@ -18,6 +18,7 @@
     "scaleMode": "linear",
     "sizeOnStartupMode": "adaptWidth",
     "templateSlug": "",
+    "useExternalSourceFiles": false,
     "version": "1.0.0",
     "name": "Monochrome",
     "description": "",
@@ -64,6 +65,7 @@
   "resources": {
     "resources": [
       {
+        "alwaysLoaded": false,
         "file": "assets/background.png",
         "kind": "image",
         "metadata": "",
@@ -72,6 +74,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/idle.png",
         "kind": "image",
         "metadata": "",
@@ -80,6 +83,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk1.png",
         "kind": "image",
         "metadata": "",
@@ -88,6 +92,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk2.png",
         "kind": "image",
         "metadata": "",
@@ -96,6 +101,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk3.png",
         "kind": "image",
         "metadata": "",
@@ -104,6 +110,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk4.png",
         "kind": "image",
         "metadata": "",
@@ -112,6 +119,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk5.png",
         "kind": "image",
         "metadata": "",
@@ -120,6 +128,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk6.png",
         "kind": "image",
         "metadata": "",
@@ -128,6 +137,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk7.png",
         "kind": "image",
         "metadata": "",
@@ -136,6 +146,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/lantern.png",
         "kind": "image",
         "metadata": "",
@@ -144,6 +155,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/lightTexture.png",
         "kind": "image",
         "metadata": "",
@@ -152,6 +164,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/NewSprite.png",
         "kind": "image",
         "metadata": "{\"extension\":\".png\"}",
@@ -160,6 +173,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/idleLantern.png",
         "kind": "image",
         "metadata": "",
@@ -168,6 +182,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk1lantern.png",
         "kind": "image",
         "metadata": "",
@@ -176,6 +191,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk2lantern.png",
         "kind": "image",
         "metadata": "",
@@ -184,6 +200,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk3lantern.png",
         "kind": "image",
         "metadata": "",
@@ -192,6 +209,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk4lantern.png",
         "kind": "image",
         "metadata": "",
@@ -200,6 +218,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk5lantern.png",
         "kind": "image",
         "metadata": "",
@@ -208,6 +227,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk6lantern.png",
         "kind": "image",
         "metadata": "",
@@ -216,6 +236,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/walk7lantern.png",
         "kind": "image",
         "metadata": "",
@@ -224,6 +245,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/demonFrogBlink1.png",
         "kind": "image",
         "metadata": "",
@@ -232,6 +254,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/demonFrogBlink2.png",
         "kind": "image",
         "metadata": "",
@@ -240,6 +263,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/demonFrogBlink3.png",
         "kind": "image",
         "metadata": "",
@@ -248,6 +272,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/demonFrogBlink4.png",
         "kind": "image",
         "metadata": "",
@@ -256,6 +281,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/tileableFloor.png",
         "kind": "image",
         "metadata": "",
@@ -264,6 +290,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/tileableBackground.png",
         "kind": "image",
         "metadata": "",
@@ -272,6 +299,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/obstacle.png",
         "kind": "image",
         "metadata": "",
@@ -280,6 +308,7 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/cylinder-obstacle.png",
         "kind": "image",
         "metadata": "",
@@ -288,10 +317,225 @@
         "userAdded": false
       },
       {
+        "alwaysLoaded": false,
         "file": "assets/cube-obstacle.png",
         "kind": "image",
         "metadata": "",
         "name": "assets/cube-obstacle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/MPLUS1p-Bold.ttf",
+        "kind": "font",
+        "metadata": "",
+        "name": "assets\\MPLUS1p-Bold.ttf",
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump1.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump3.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump4.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump5.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump6.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump7.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/jump8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\jump8.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump1.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump2.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump3.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump4.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump5.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump5.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump6.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump6.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump7.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump7.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/playerLanternJump8.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\playerLanternJump8.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/fall1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\fall1.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/fall2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\fall2.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/fall3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\fall3.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/die1.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\die1.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/die2.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\die2.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/die3.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\die3.png",
+        "smoothed": true,
+        "userAdded": true
+      },
+      {
+        "alwaysLoaded": false,
+        "file": "assets/die4.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets\\die4.png",
         "smoothed": true,
         "userAdded": false
       }
@@ -308,8 +552,8 @@
     {
       "b": 209,
       "disableInputWhenNotFocused": true,
-      "mangledName": "Untitled_32scene",
-      "name": "Untitled scene",
+      "mangledName": "Level_321",
+      "name": "Level 1",
       "r": 209,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
@@ -325,7 +569,7 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5995738389111185,
+        "zoomFactor": 0.2890516203134971,
         "windowMask": false
       },
       "objectsGroups": [],
@@ -348,7 +592,7 @@
           "persistentUuid": "25b12d81-806d-4790-b66d-0027a8e7caac",
           "width": 203,
           "x": 105,
-          "y": 713,
+          "y": 707,
           "zOrder": 2,
           "numberProperties": [],
           "stringProperties": [],
@@ -438,9 +682,25 @@
           "name": "lantern",
           "persistentUuid": "77138796-ddcc-4af0-b027-41d27715bff2",
           "width": 85,
-          "x": 1627,
-          "y": 451,
+          "x": 1448,
+          "y": -397,
           "zOrder": 3,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "GUI",
+          "name": "playerHealth",
+          "persistentUuid": "2a890f07-49b4-444d-949c-6a928adef690",
+          "width": 0,
+          "x": 30,
+          "y": 34,
+          "zOrder": 12,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -449,15 +709,48 @@
           "angle": 90,
           "customSize": true,
           "depth": 1,
-          "height": 132,
+          "height": 37,
           "keepRatio": true,
           "layer": "Enemies",
           "name": "demonFrog",
-          "persistentUuid": "72ac88ac-dd12-4884-ae4e-df1d50519fed",
-          "width": 132,
-          "x": 1387,
-          "y": 699,
+          "persistentUuid": "e5a4ed45-b23c-476c-9ee1-f3e6e76a9d26",
+          "width": 37,
+          "x": 1661,
+          "y": 520,
           "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 90,
+          "customSize": true,
+          "depth": 1,
+          "height": 27,
+          "keepRatio": true,
+          "layer": "Enemies",
+          "name": "demonFrog",
+          "persistentUuid": "350d2060-8bcf-46e3-a3a4-80ba1abe6475",
+          "width": 27,
+          "x": 2224,
+          "y": 779,
+          "zOrder": 11,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "keepRatio": true,
+          "layer": "GUI",
+          "name": "Restart",
+          "persistentUuid": "b6848ac3-391b-40fd-9f2e-e760df551db4",
+          "width": 0,
+          "x": 1699,
+          "y": 42,
+          "zOrder": 13,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -530,7 +823,14 @@
           "name": "player",
           "type": "Sprite",
           "updateIfNotVisible": false,
-          "variables": [],
+          "variables": [
+            {
+              "folded": true,
+              "name": "health",
+              "type": "number",
+              "value": 2
+            }
+          ],
           "effects": [],
           "behaviors": [
             {
@@ -639,11 +939,11 @@
                           },
                           {
                             "x": 352.5,
-                            "y": 498.5
+                            "y": 495
                           },
                           {
-                            "x": 143,
-                            "y": 498.5
+                            "x": 141.5,
+                            "y": 496
                           }
                         ]
                       ]
@@ -710,8 +1010,8 @@
                             "y": 34.5
                           },
                           {
-                            "x": 327.5,
-                            "y": 498.5
+                            "x": 328.5,
+                            "y": 495
                           },
                           {
                             "x": 158,
@@ -746,12 +1046,12 @@
                             "y": 29.5
                           },
                           {
-                            "x": 290,
-                            "y": 511
+                            "x": 290.5,
+                            "y": 495
                           },
                           {
-                            "x": 185.5,
-                            "y": 512
+                            "x": 184.5,
+                            "y": 483
                           }
                         ]
                       ]
@@ -782,12 +1082,12 @@
                             "y": 32
                           },
                           {
-                            "x": 277.5,
-                            "y": 512
+                            "x": 274.5,
+                            "y": 494
                           },
                           {
-                            "x": 185.5,
-                            "y": 512
+                            "x": 217.5,
+                            "y": 495
                           }
                         ]
                       ]
@@ -818,8 +1118,8 @@
                             "y": 30.5
                           },
                           {
-                            "x": 326,
-                            "y": 512
+                            "x": 325.5,
+                            "y": 494
                           },
                           {
                             "x": 182,
@@ -854,12 +1154,396 @@
                             "y": 30.5
                           },
                           {
-                            "x": 364.5,
-                            "y": 512
+                            "x": 359.5,
+                            "y": 489
                           },
                           {
-                            "x": 143.5,
-                            "y": 512
+                            "x": 146.5,
+                            "y": 493
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "jump",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\jump1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 194.5,
+                            "y": 34
+                          },
+                          {
+                            "x": 365.5,
+                            "y": 35
+                          },
+                          {
+                            "x": 307.5,
+                            "y": 498
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 499
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\jump2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 194.5,
+                            "y": 34
+                          },
+                          {
+                            "x": 419.5,
+                            "y": 37
+                          },
+                          {
+                            "x": 346.5,
+                            "y": 486
+                          },
+                          {
+                            "x": 183.5,
+                            "y": 479
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\jump3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 194.5,
+                            "y": 34
+                          },
+                          {
+                            "x": 405.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 348.5,
+                            "y": 465
+                          },
+                          {
+                            "x": 196.5,
+                            "y": 437
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\jump4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 194.5,
+                            "y": 34
+                          },
+                          {
+                            "x": 466.5,
+                            "y": 36
+                          },
+                          {
+                            "x": 454.5,
+                            "y": 435
+                          },
+                          {
+                            "x": 223.5,
+                            "y": 378
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "fall",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\fall1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 85.5,
+                            "y": 323
+                          },
+                          {
+                            "x": 54.5,
+                            "y": 279
+                          },
+                          {
+                            "x": 59.5,
+                            "y": 232
+                          },
+                          {
+                            "x": 132.5,
+                            "y": 155
+                          },
+                          {
+                            "x": 148.5,
+                            "y": 119
+                          },
+                          {
+                            "x": 198.5,
+                            "y": 36
+                          },
+                          {
+                            "x": 294.5,
+                            "y": 58
+                          },
+                          {
+                            "x": 475.5,
+                            "y": 175
+                          },
+                          {
+                            "x": 456.5,
+                            "y": 247
+                          },
+                          {
+                            "x": 381.5,
+                            "y": 321
+                          },
+                          {
+                            "x": 354.5,
+                            "y": 340
+                          },
+                          {
+                            "x": 308.5,
+                            "y": 341
+                          },
+                          {
+                            "x": 132.5,
+                            "y": 328
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\fall2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 85.5,
+                            "y": 323
+                          },
+                          {
+                            "x": 54.5,
+                            "y": 279
+                          },
+                          {
+                            "x": 59.5,
+                            "y": 232
+                          },
+                          {
+                            "x": 132.5,
+                            "y": 155
+                          },
+                          {
+                            "x": 148.5,
+                            "y": 119
+                          },
+                          {
+                            "x": 198.5,
+                            "y": 36
+                          },
+                          {
+                            "x": 294.5,
+                            "y": 58
+                          },
+                          {
+                            "x": 475.5,
+                            "y": 175
+                          },
+                          {
+                            "x": 456.5,
+                            "y": 247
+                          },
+                          {
+                            "x": 381.5,
+                            "y": 321
+                          },
+                          {
+                            "x": 354.5,
+                            "y": 340
+                          },
+                          {
+                            "x": 308.5,
+                            "y": 341
+                          },
+                          {
+                            "x": 132.5,
+                            "y": 328
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\fall3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 279
+                      },
+                      "centerPoint": {
+                        "automatic": false,
+                        "name": "centre",
+                        "x": 256.5,
+                        "y": 273
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 85.5,
+                            "y": 323
+                          },
+                          {
+                            "x": 54.5,
+                            "y": 279
+                          },
+                          {
+                            "x": 59.5,
+                            "y": 232
+                          },
+                          {
+                            "x": 132.5,
+                            "y": 155
+                          },
+                          {
+                            "x": 148.5,
+                            "y": 119
+                          },
+                          {
+                            "x": 198.5,
+                            "y": 36
+                          },
+                          {
+                            "x": 294.5,
+                            "y": 58
+                          },
+                          {
+                            "x": 475.5,
+                            "y": 175
+                          },
+                          {
+                            "x": 456.5,
+                            "y": 247
+                          },
+                          {
+                            "x": 381.5,
+                            "y": 321
+                          },
+                          {
+                            "x": 354.5,
+                            "y": 340
+                          },
+                          {
+                            "x": 308.5,
+                            "y": 341
+                          },
+                          {
+                            "x": 132.5,
+                            "y": 328
                           }
                         ]
                       ]
@@ -1019,7 +1703,14 @@
           "name": "playerLantern",
           "type": "Sprite",
           "updateIfNotVisible": false,
-          "variables": [],
+          "variables": [
+            {
+              "folded": true,
+              "name": "health",
+              "type": "number",
+              "value": 0
+            }
+          ],
           "effects": [],
           "behaviors": [
             {
@@ -1614,6 +2305,354 @@
                   ]
                 }
               ]
+            },
+            {
+              "name": "jump",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump1.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump2.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump3.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump4.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump5.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump6.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump7.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\playerLanternJump8.png",
+                      "points": [
+                        {
+                          "name": "LightPoint",
+                          "x": 322,
+                          "y": 356
+                        }
+                      ],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 256.5,
+                        "y": 273.5
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 207.5,
+                            "y": 32
+                          },
+                          {
+                            "x": 321.5,
+                            "y": 27
+                          },
+                          {
+                            "x": 344.5,
+                            "y": 496
+                          },
+                          {
+                            "x": 181.5,
+                            "y": 492
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         },
@@ -1632,7 +2671,7 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": false,
+                  "looping": true,
                   "timeBetweenFrames": 0.14285714285714285,
                   "sprites": [
                     {
@@ -1868,10 +2907,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": false,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": false,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ]
@@ -1897,10 +2936,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ],
@@ -1965,10 +3004,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ],
@@ -2033,10 +3072,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ],
@@ -2090,6 +3129,480 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "playerHealth",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Health init",
+          "font": "assets\\MPLUS1p-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 50,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "255;255;255",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Health init",
+            "font": "assets\\MPLUS1p-Bold.ttf",
+            "textAlignment": "left",
+            "characterSize": 50,
+            "color": "0;0;0"
+          }
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "NewSprite",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "animations": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "playerDead",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "acceleration": 1500,
+              "canGoDownFromJumpthru": true,
+              "canGrabPlatforms": false,
+              "canGrabWithoutMoving": true,
+              "deceleration": 1500,
+              "gravity": 1000,
+              "ignoreDefaultControls": true,
+              "jumpSpeed": 600,
+              "jumpSustainTime": 0.2,
+              "ladderClimbingSpeed": 150,
+              "maxFallingSpeed": 700,
+              "maxSpeed": 250,
+              "name": "PlatformerObject",
+              "slopeMaxAngle": 60,
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
+              "useLegacyTrajectory": false,
+              "xGrabTolerance": 10,
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "die",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\die1.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 57.5,
+                            "y": 222
+                          },
+                          {
+                            "x": 77.5,
+                            "y": 168
+                          },
+                          {
+                            "x": 145.5,
+                            "y": 129
+                          },
+                          {
+                            "x": 194.5,
+                            "y": 40
+                          },
+                          {
+                            "x": 265.5,
+                            "y": 41
+                          },
+                          {
+                            "x": 303.5,
+                            "y": 66
+                          },
+                          {
+                            "x": 474.5,
+                            "y": 164
+                          },
+                          {
+                            "x": 467.5,
+                            "y": 219
+                          },
+                          {
+                            "x": 512,
+                            "y": 266
+                          },
+                          {
+                            "x": 512,
+                            "y": 369
+                          },
+                          {
+                            "x": 394.5,
+                            "y": 423
+                          },
+                          {
+                            "x": 337.5,
+                            "y": 492
+                          },
+                          {
+                            "x": 204.5,
+                            "y": 346
+                          },
+                          {
+                            "x": 169.5,
+                            "y": 259
+                          },
+                          {
+                            "x": 133.5,
+                            "y": 202
+                          },
+                          {
+                            "x": 130.5,
+                            "y": 176
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\die2.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 57.5,
+                            "y": 222
+                          },
+                          {
+                            "x": 77.5,
+                            "y": 168
+                          },
+                          {
+                            "x": 145.5,
+                            "y": 129
+                          },
+                          {
+                            "x": 194.5,
+                            "y": 40
+                          },
+                          {
+                            "x": 265.5,
+                            "y": 41
+                          },
+                          {
+                            "x": 303.5,
+                            "y": 66
+                          },
+                          {
+                            "x": 474.5,
+                            "y": 164
+                          },
+                          {
+                            "x": 467.5,
+                            "y": 219
+                          },
+                          {
+                            "x": 512,
+                            "y": 266
+                          },
+                          {
+                            "x": 512,
+                            "y": 369
+                          },
+                          {
+                            "x": 354.5,
+                            "y": 474
+                          },
+                          {
+                            "x": 331.5,
+                            "y": 473
+                          },
+                          {
+                            "x": 261.5,
+                            "y": 370
+                          },
+                          {
+                            "x": 199.5,
+                            "y": 374
+                          },
+                          {
+                            "x": 87.5,
+                            "y": 389
+                          },
+                          {
+                            "x": 54.5,
+                            "y": 335
+                          },
+                          {
+                            "x": 46.5,
+                            "y": 260
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\die3.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 57.5,
+                            "y": 222
+                          },
+                          {
+                            "x": 77.5,
+                            "y": 168
+                          },
+                          {
+                            "x": 145.5,
+                            "y": 129
+                          },
+                          {
+                            "x": 194.5,
+                            "y": 40
+                          },
+                          {
+                            "x": 265.5,
+                            "y": 41
+                          },
+                          {
+                            "x": 303.5,
+                            "y": 66
+                          },
+                          {
+                            "x": 474.5,
+                            "y": 164
+                          },
+                          {
+                            "x": 467.5,
+                            "y": 219
+                          },
+                          {
+                            "x": 512,
+                            "y": 266
+                          },
+                          {
+                            "x": 420.5,
+                            "y": 276
+                          },
+                          {
+                            "x": 373.5,
+                            "y": 333
+                          },
+                          {
+                            "x": 275.5,
+                            "y": 339
+                          },
+                          {
+                            "x": 193.5,
+                            "y": 307
+                          },
+                          {
+                            "x": 115.5,
+                            "y": 331
+                          },
+                          {
+                            "x": 64.5,
+                            "y": 312
+                          },
+                          {
+                            "x": 46.5,
+                            "y": 260
+                          }
+                        ]
+                      ]
+                    },
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets\\die4.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 64.5,
+                            "y": 219
+                          },
+                          {
+                            "x": 77.5,
+                            "y": 168
+                          },
+                          {
+                            "x": 145.5,
+                            "y": 129
+                          },
+                          {
+                            "x": 194.5,
+                            "y": 40
+                          },
+                          {
+                            "x": 265.5,
+                            "y": 41
+                          },
+                          {
+                            "x": 303.5,
+                            "y": 66
+                          },
+                          {
+                            "x": 474.5,
+                            "y": 164
+                          },
+                          {
+                            "x": 467.5,
+                            "y": 219
+                          },
+                          {
+                            "x": 512,
+                            "y": 266
+                          },
+                          {
+                            "x": 448.5,
+                            "y": 285
+                          },
+                          {
+                            "x": 352.5,
+                            "y": 299
+                          },
+                          {
+                            "x": 318.5,
+                            "y": 312
+                          },
+                          {
+                            "x": 258.5,
+                            "y": 311
+                          },
+                          {
+                            "x": 177.5,
+                            "y": 280
+                          },
+                          {
+                            "x": 93.5,
+                            "y": 259
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "bold": false,
+          "italic": false,
+          "name": "Restart",
+          "smoothed": true,
+          "type": "TextObject::Text",
+          "underlined": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [],
+          "string": "Restart",
+          "font": "assets\\MPLUS1p-Bold.ttf",
+          "textAlignment": "left",
+          "characterSize": 50,
+          "color": {
+            "b": 0,
+            "g": 0,
+            "r": 0
+          },
+          "content": {
+            "bold": false,
+            "isOutlineEnabled": false,
+            "isShadowEnabled": false,
+            "italic": false,
+            "outlineColor": "0;0;0",
+            "outlineThickness": 2,
+            "shadowAngle": 90,
+            "shadowBlurRadius": 2,
+            "shadowColor": "0;0;0",
+            "shadowDistance": 4,
+            "shadowOpacity": 127,
+            "smoothed": true,
+            "underlined": false,
+            "text": "Restart",
+            "font": "assets\\MPLUS1p-Bold.ttf",
+            "textAlignment": "left",
+            "characterSize": 50,
+            "color": "0;0;0"
+          }
         }
       ],
       "objectsFolderStructure": {
@@ -2130,6 +3643,18 @@
           },
           {
             "objectName": "cylinderObstacle"
+          },
+          {
+            "objectName": "playerHealth"
+          },
+          {
+            "objectName": "NewSprite"
+          },
+          {
+            "objectName": "playerDead"
+          },
+          {
+            "objectName": "Restart"
           }
         ]
       },
@@ -2139,6 +3664,127 @@
           "conditions": [
             {
               "type": {
+                "value": "SceneInstancesCount"
+              },
+              "parameters": [
+                "",
+                "player",
+                ">",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "tileableBackground",
+                "=",
+                "tileableBackground.X() - 50 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "tileableFloor",
+                "=",
+                "tileableFloor.X() - 150 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "cylinderObstacle",
+                "=",
+                "cylinderObstacle.X() - 150 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "lantern",
+                "=",
+                "lantern.X() - 150 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "playerHealth",
+                "Text",
+                "=",
+                "\"Health: \" + ToString(player.health)"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "demonFrog",
+                "=",
+                "demonFrog.X() - 150 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Cache"
+              },
+              "parameters": [
+                "Restart"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SceneInstancesCount"
+              },
+              "parameters": [
+                "",
+                "playerLantern",
+                ">",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextContainerCapability::TextContainerBehavior::SetValue"
+              },
+              "parameters": [
+                "playerHealth",
+                "Text",
+                "=",
+                "\"Health: \" + ToString(playerLantern.health)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
                 "value": "KeyFromTextPressed"
               },
               "parameters": [
@@ -2161,17 +3807,6 @@
             },
             {
               "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
-              },
-              "parameters": [
-                "player",
-                "Animation",
-                "=",
-                "1"
-              ]
-            },
-            {
-              "type": {
                 "value": "FlippableCapability::FlippableBehavior::FlipX"
               },
               "parameters": [
@@ -2193,6 +3828,99 @@
             },
             {
               "type": {
+                "value": "FlippableCapability::FlippableBehavior::FlipX"
+              },
+              "parameters": [
+                "playerLantern",
+                "Flippable",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Right\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsFalling"
+              },
+              "parameters": [
+                "player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsJumping"
+              },
+              "parameters": [
+                "player",
+                "PlatformerObject"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "player",
+                "Animation",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Right\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsJumping"
+              },
+              "parameters": [
+                "playerLantern",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsFalling"
+              },
+              "parameters": [
+                "playerLantern",
+                "PlatformerObject"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
               },
               "parameters": [
@@ -2200,16 +3928,6 @@
                 "Animation",
                 "=",
                 "1"
-              ]
-            },
-            {
-              "type": {
-                "value": "FlippableCapability::FlippableBehavior::FlipX"
-              },
-              "parameters": [
-                "playerLantern",
-                "Flippable",
-                ""
               ]
             }
           ]
@@ -2241,17 +3959,6 @@
             },
             {
               "type": {
-                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
-              },
-              "parameters": [
-                "player",
-                "Animation",
-                "=",
-                "1"
-              ]
-            },
-            {
-              "type": {
                 "value": "FlippableCapability::FlippableBehavior::FlipX"
               },
               "parameters": [
@@ -2280,7 +3987,90 @@
                 "Flippable",
                 "yes"
               ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
             },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsFalling"
+              },
+              "parameters": [
+                "player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsJumping"
+              },
+              "parameters": [
+                "player",
+                "PlatformerObject"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
+              },
+              "parameters": [
+                "player",
+                "Animation",
+                "=",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"Left\""
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsFalling"
+              },
+              "parameters": [
+                "playerLantern",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "PlatformBehavior::IsJumping"
+              },
+              "parameters": [
+                "playerLantern",
+                "PlatformerObject"
+              ]
+            }
+          ],
+          "actions": [
             {
               "type": {
                 "value": "AnimatableCapability::AnimatableBehavior::SetIndex"
@@ -2372,16 +4162,7 @@
         },
         {
           "type": "BuiltinCommonInstructions::Standard",
-          "conditions": [
-            {
-              "type": {
-                "value": "DepartScene"
-              },
-              "parameters": [
-                ""
-              ]
-            }
-          ],
+          "conditions": [],
           "actions": []
         },
         {
@@ -2411,6 +4192,17 @@
                 "player.X()",
                 "player.Y()",
                 "\"Player\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ModVarObjet"
+              },
+              "parameters": [
+                "playerLantern",
+                "health",
+                "=",
+                "player.health"
               ]
             },
             {
@@ -2490,54 +4282,33 @@
           "conditions": [
             {
               "type": {
-                "value": "BooleanVariable"
+                "value": "CollisionNP"
               },
               "parameters": [
-                "gameStart",
-                "True",
+                "player",
+                "demonFrog",
+                "",
+                "",
                 ""
               ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "MettreX"
+                "value": "ModVarObjet"
               },
               "parameters": [
-                "tileableBackground",
-                "=",
-                "tileableBackground.X() - 50 * TimeDelta()"
-              ]
-            },
-            {
-              "type": {
-                "value": "MettreX"
-              },
-              "parameters": [
-                "tileableFloor",
-                "=",
-                "tileableFloor.X() - 150 * TimeDelta()"
-              ]
-            },
-            {
-              "type": {
-                "value": "MettreX"
-              },
-              "parameters": [
-                "cylinderObstacle",
-                "=",
-                "cylinderObstacle.X() - 150 * TimeDelta()"
-              ]
-            },
-            {
-              "type": {
-                "value": "MettreX"
-              },
-              "parameters": [
-                "lantern",
-                "=",
-                "lantern.X() - 150 * TimeDelta()"
+                "player",
+                "health",
+                "-",
+                "1"
               ]
             }
           ]
@@ -2547,23 +4318,360 @@
           "conditions": [
             {
               "type": {
-                "value": "KeyFromTextPressed"
+                "value": "CollisionNP"
+              },
+              "parameters": [
+                "playerLantern",
+                "demonFrog",
+                "",
+                "",
+                ""
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "ModVarObjet"
+              },
+              "parameters": [
+                "playerLantern",
+                "health",
+                "-",
+                "1"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyPressed"
               },
               "parameters": [
                 "",
-                "\"s\""
+                "Space"
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "player",
+                "Animation",
+                "=",
+                "\"jump\""
+              ]
+            },
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "playerLantern",
+                "Animation",
+                "=",
+                "\"jump\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::IsFalling"
+              },
+              "parameters": [
+                "playerLantern",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "value": "BuiltinCommonInstructions::Once"
+              },
+              "parameters": []
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "player",
+                "Animation",
+                "=",
+                "\"fall\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::IsOnFloor"
+              },
+              "parameters": [
+                "player",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "AnyKeyPressed"
+              },
+              "parameters": [
+                ""
               ]
             }
           ],
           "actions": [
             {
               "type": {
-                "value": "SetBooleanVariable"
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
               },
               "parameters": [
-                "gameStart",
-                "True",
+                "player",
+                "Animation",
+                "=",
+                "\"idle\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "PlatformBehavior::IsOnFloor"
+              },
+              "parameters": [
+                "playerLantern",
+                "PlatformerObject"
+              ]
+            },
+            {
+              "type": {
+                "inverted": true,
+                "value": "AnyKeyPressed"
+              },
+              "parameters": [
                 ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "AnimatableCapability::AnimatableBehavior::SetName"
+              },
+              "parameters": [
+                "playerLantern",
+                "Animation",
+                "=",
+                "\"idle\""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "VarObjet"
+              },
+              "parameters": [
+                "player",
+                "health",
+                "=",
+                "0"
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "Create"
+              },
+              "parameters": [
+                "",
+                "playerDead",
+                "player.X()-50",
+                "player.Y()",
+                "\"Player\""
+              ]
+            },
+            {
+              "type": {
+                "value": "ScalableCapability::ScalableBehavior::SetX"
+              },
+              "parameters": [
+                "playerDead",
+                "Scale",
+                "=",
+                "player.Scale::X()"
+              ]
+            },
+            {
+              "type": {
+                "value": "ScalableCapability::ScalableBehavior::SetY"
+              },
+              "parameters": [
+                "playerDead",
+                "Scale",
+                "=",
+                "player.Scale::Y()"
+              ]
+            },
+            {
+              "type": {
+                "value": "Delete"
+              },
+              "parameters": [
+                "player",
+                "Scale"
+              ]
+            },
+            {
+              "type": {
+                "value": "Montre"
+              },
+              "parameters": [
+                "Restart",
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "Restart",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextObject::ChangeColor"
+              },
+              "parameters": [
+                "Restart",
+                "\"243;255;0\""
+              ]
+            }
+          ],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonPressed"
+                  },
+                  "parameters": [
+                    "",
+                    "Left"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "TextObject::ChangeColor"
+                  },
+                  "parameters": [
+                    "Restart",
+                    "\"0;255;33\""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "MouseButtonReleased"
+                  },
+                  "parameters": [
+                    "",
+                    "Left"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Scene"
+                  },
+                  "parameters": [
+                    "",
+                    "\"Level 1\"",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "inverted": true,
+                "value": "SourisSurObjet"
+              },
+              "parameters": [
+                "Restart",
+                "",
+                "",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "TextObject::ChangeColor"
+              },
+              "parameters": [
+                "Restart",
+                "\"0;0;0\""
               ]
             }
           ]
@@ -2826,6 +4934,39 @@
               }
             }
           ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "GUI",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Light",
+              "doubleParameters": {
+                "elevation": 45,
+                "intensity": 1,
+                "rotation": 0
+              },
+              "stringParameters": {
+                "groundColor": "64;64;64",
+                "skyColor": "255;255;255",
+                "top": "Y-"
+              },
+              "booleanParameters": {}
+            }
+          ]
         }
       ],
       "behaviorsSharedData": [
@@ -2860,11 +5001,16 @@
         {
           "name": "Scale",
           "type": "ScalableCapability::ScalableBehavior"
+        },
+        {
+          "name": "Text",
+          "type": "TextContainerCapability::TextContainerBehavior"
         }
       ]
     }
   ],
   "externalEvents": [],
   "eventsFunctionsExtensions": [],
-  "externalLayouts": []
+  "externalLayouts": [],
+  "externalSourceFiles": []
 }
