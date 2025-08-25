@@ -1,7 +1,7 @@
 {
   "firstLayout": "",
   "gdVersion": {
-    "build": 239,
+    "build": 238,
     "major": 5,
     "minor": 5,
     "revision": 0
@@ -254,6 +254,46 @@
         "name": "assets\\demonFrogBlink4.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "assets/tileableFloor.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/tileableFloor.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/tileableBackground.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/tileableBackground.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/obstacle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/obstacle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cylinder-obstacle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/cylinder-obstacle.png",
+        "smoothed": true,
+        "userAdded": false
+      },
+      {
+        "file": "assets/cube-obstacle.png",
+        "kind": "image",
+        "metadata": "",
+        "name": "assets/cube-obstacle.png",
+        "smoothed": true,
+        "userAdded": false
       }
     ],
     "resourceFolders": []
@@ -285,25 +325,54 @@
         "gridColor": 10401023,
         "gridAlpha": 0.8,
         "snap": false,
-        "zoomFactor": 0.5427920802473287,
+        "zoomFactor": 0.5995738389111185,
         "windowMask": false
       },
       "objectsGroups": [],
-      "variables": [],
+      "variables": [
+        {
+          "name": "gameStart",
+          "type": "boolean",
+          "value": false
+        }
+      ],
       "instances": [
         {
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 1352,
+          "height": 203,
           "keepRatio": true,
-          "layer": "",
-          "name": "background",
-          "persistentUuid": "b0dba2d1-08fa-4cc3-a95a-31dc703d6725",
-          "width": 2028,
-          "x": -38,
-          "y": -222,
-          "zOrder": 1,
+          "layer": "Player",
+          "name": "player",
+          "persistentUuid": "25b12d81-806d-4790-b66d-0027a8e7caac",
+          "width": 203,
+          "x": 105,
+          "y": 713,
+          "zOrder": 2,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": [
+            {
+              "name": "Health",
+              "type": "number",
+              "value": 3
+            }
+          ]
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 278,
+          "keepRatio": true,
+          "layer": "Floor",
+          "name": "tileableFloor",
+          "persistentUuid": "52fddda2-186e-4c0f-aba9-c118b61cf1ca",
+          "width": 51410,
+          "x": -2,
+          "y": 800,
+          "zOrder": 8,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -312,15 +381,49 @@
           "angle": 0,
           "customSize": true,
           "depth": 1,
-          "height": 203,
+          "height": 1024,
           "keepRatio": true,
-          "layer": "",
-          "name": "player",
-          "persistentUuid": "25b12d81-806d-4790-b66d-0027a8e7caac",
-          "width": 203,
-          "x": 95,
-          "y": 872,
-          "zOrder": 2,
+          "layer": "Background",
+          "name": "tileableBackground",
+          "persistentUuid": "2e8c1ff3-85ef-4096-a6b9-6a41c65e4271",
+          "width": 11289,
+          "x": 1,
+          "y": -209,
+          "zOrder": 9,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 2,
+          "height": 572,
+          "keepRatio": true,
+          "layer": "Floor",
+          "name": "cylinderObstacle",
+          "persistentUuid": "494c24c9-0ffd-4864-bf32-3d0e0478fcb2",
+          "width": 572,
+          "x": 967,
+          "y": 444,
+          "zOrder": 10,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 3,
+          "height": 771,
+          "keepRatio": true,
+          "layer": "Floor",
+          "name": "cylinderObstacle",
+          "persistentUuid": "7fafb191-5db8-423b-95bf-c8a6de1f16fa",
+          "width": 771,
+          "x": 1271,
+          "y": 308,
+          "zOrder": 10,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -331,225 +434,30 @@
           "depth": 0,
           "height": 85,
           "keepRatio": true,
-          "layer": "",
+          "layer": "Player",
           "name": "lantern",
-          "persistentUuid": "002354ef-3059-497b-b61b-c3e532396dd1",
+          "persistentUuid": "77138796-ddcc-4af0-b027-41d27715bff2",
           "width": 85,
-          "x": 877,
-          "y": 680,
+          "x": 1627,
+          "y": 451,
           "zOrder": 3,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
         },
         {
-          "angle": 0,
-          "customSize": false,
-          "height": 0,
-          "keepRatio": true,
-          "layer": "Lighting",
-          "name": "lanternLight",
-          "persistentUuid": "8fcbdd9e-7996-4ba7-9dba-2e9e3d9d2910",
-          "width": 0,
-          "x": 922,
-          "y": 727,
-          "zOrder": 4,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
+          "angle": 90,
           "customSize": true,
           "depth": 1,
-          "height": 163,
+          "height": 132,
           "keepRatio": true,
-          "layer": "",
-          "name": "Ground",
-          "opacity": 0,
-          "persistentUuid": "7d81ade2-e8c9-46cd-b829-51e7d9836527",
-          "width": 2017,
-          "x": -34,
-          "y": 966,
-          "zOrder": 5,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 163,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Ground",
-          "opacity": 0,
-          "persistentUuid": "211623cb-8219-4104-a904-f52d2009adef",
-          "width": 175,
-          "x": 514,
-          "y": 805,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 214,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Ground",
-          "opacity": 0,
-          "persistentUuid": "3cec5bd4-7540-40c5-94d0-9ff89b1d9326",
-          "width": 111,
-          "x": 837,
-          "y": 776,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 114,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Ground",
-          "opacity": 0,
-          "persistentUuid": "add73ec0-e6a0-47d2-ae97-94c309a193ac",
-          "width": 79,
-          "x": 949,
-          "y": 850,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 70,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Ground",
-          "opacity": 0,
-          "persistentUuid": "0af1fcec-fa4d-4956-9357-05a7d3e4bebe",
-          "width": 271,
-          "x": 839,
-          "y": 924,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 1,
-          "height": 370,
-          "keepRatio": true,
-          "layer": "",
-          "name": "Ground",
-          "opacity": 0,
-          "persistentUuid": "23f85d1c-159e-41cf-9ead-e81e4e69b5f5",
-          "width": 87,
-          "x": 1264,
-          "y": 623,
-          "zOrder": 6,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 64,
-          "keepRatio": true,
-          "layer": "",
+          "layer": "Enemies",
           "name": "demonFrog",
-          "persistentUuid": "09a5d9d4-a06a-4867-9faf-765517d13623",
-          "width": 64,
-          "x": 155,
-          "y": 664,
-          "zOrder": 7,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "height": 64,
-          "keepRatio": true,
-          "layer": "",
-          "name": "demonFrog",
-          "persistentUuid": "734f11e2-54ba-488d-954c-033ff70a3da1",
-          "width": 64,
-          "x": 1065,
-          "y": 495,
-          "zOrder": 7,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "flippedX": true,
-          "height": 64,
-          "keepRatio": true,
-          "layer": "",
-          "name": "demonFrog",
-          "persistentUuid": "476507eb-f124-4985-8057-a175f675958d",
-          "width": 64,
-          "x": 731,
-          "y": 804,
-          "zOrder": 7,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 0,
-          "customSize": true,
-          "depth": 0,
-          "flippedX": true,
-          "height": 64,
-          "keepRatio": true,
-          "layer": "",
-          "name": "demonFrog",
-          "persistentUuid": "4230f4d5-bcfa-410b-9a64-7c82c14a27bf",
-          "width": 64,
-          "x": 1337,
-          "y": 835,
-          "zOrder": 7,
-          "numberProperties": [],
-          "stringProperties": [],
-          "initialVariables": []
-        },
-        {
-          "angle": 319,
-          "customSize": true,
-          "depth": 0,
-          "flippedX": true,
-          "height": 64,
-          "keepRatio": true,
-          "layer": "",
-          "name": "demonFrog",
-          "persistentUuid": "895234cf-6f12-4a07-a6c0-392954706b38",
-          "width": 64,
-          "x": 1768,
+          "persistentUuid": "72ac88ac-dd12-4884-ae4e-df1d50519fed",
+          "width": 132,
+          "x": 1387,
           "y": 699,
-          "zOrder": 7,
+          "zOrder": 11,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
@@ -626,6 +534,8 @@
           "effects": [],
           "behaviors": [
             {
+              "name": "PlatformerObject",
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
               "acceleration": 1500,
               "canGoDownFromJumpthru": true,
               "canGrabPlatforms": false,
@@ -638,9 +548,7 @@
               "ladderClimbingSpeed": 150,
               "maxFallingSpeed": 700,
               "maxSpeed": 250,
-              "name": "PlatformerObject",
               "slopeMaxAngle": 60,
-              "type": "PlatformBehavior::PlatformerObjectBehavior",
               "useLegacyTrajectory": false,
               "useRepeatedJump": false,
               "xGrabTolerance": 10,
@@ -682,12 +590,12 @@
                             "y": 30.5
                           },
                           {
-                            "x": 343.5,
-                            "y": 512
+                            "x": 335.5,
+                            "y": 491.5
                           },
                           {
-                            "x": 165.5,
-                            "y": 512
+                            "x": 169.5,
+                            "y": 494
                           }
                         ]
                       ]
@@ -1046,10 +954,10 @@
           "effects": [],
           "behaviors": [
             {
-              "canBeGrabbed": true,
               "name": "Platform",
-              "platformType": "NormalPlatform",
               "type": "PlatformBehavior::PlatformBehavior",
+              "canBeGrabbed": true,
+              "platformType": "NormalPlatform",
               "yGrabOffset": 0
             }
           ],
@@ -1106,7 +1014,7 @@
           ]
         },
         {
-          "adaptCollisionMaskAutomatically": true,
+          "adaptCollisionMaskAutomatically": false,
           "assetStoreId": "",
           "name": "playerLantern",
           "type": "Sprite",
@@ -1115,6 +1023,8 @@
           "effects": [],
           "behaviors": [
             {
+              "name": "PlatformerObject",
+              "type": "PlatformBehavior::PlatformerObjectBehavior",
               "acceleration": 1500,
               "canGoDownFromJumpthru": true,
               "canGrabPlatforms": false,
@@ -1127,9 +1037,7 @@
               "ladderClimbingSpeed": 150,
               "maxFallingSpeed": 700,
               "maxSpeed": 250,
-              "name": "PlatformerObject",
               "slopeMaxAngle": 60,
-              "type": "PlatformBehavior::PlatformerObjectBehavior",
               "useLegacyTrajectory": false,
               "useRepeatedJump": false,
               "xGrabTolerance": 10,
@@ -1169,20 +1077,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1223,20 +1131,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1265,20 +1173,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1307,20 +1215,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1349,20 +1257,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1391,20 +1299,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1433,20 +1341,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1475,20 +1383,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1517,20 +1425,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1559,20 +1467,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1601,20 +1509,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1643,20 +1551,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1685,20 +1593,20 @@
                       "customCollisionMask": [
                         [
                           {
-                            "x": 0,
-                            "y": 0
+                            "x": 207.5,
+                            "y": 32
                           },
                           {
-                            "x": 512,
-                            "y": 0
+                            "x": 321.5,
+                            "y": 27
                           },
                           {
-                            "x": 512,
-                            "y": 512
+                            "x": 344.5,
+                            "y": 496
                           },
                           {
-                            "x": 0,
-                            "y": 512
+                            "x": 181.5,
+                            "y": 492
                           }
                         ]
                       ]
@@ -1724,7 +1632,7 @@
               "useMultipleDirections": false,
               "directions": [
                 {
-                  "looping": true,
+                  "looping": false,
                   "timeBetweenFrames": 0.14285714285714285,
                   "sprites": [
                     {
@@ -1948,6 +1856,240 @@
               ]
             }
           ]
+        },
+        {
+          "assetStoreId": "",
+          "height": 278,
+          "name": "tileableFloor",
+          "texture": "assets/tileableFloor.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 880,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "canBeGrabbed": false,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ]
+        },
+        {
+          "assetStoreId": "",
+          "height": 1024,
+          "name": "tileableBackground",
+          "texture": "assets/tileableBackground.png",
+          "type": "TiledSpriteObject::TiledSprite",
+          "width": 3072,
+          "variables": [],
+          "effects": [],
+          "behaviors": []
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "Obstacle",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "Obstacle",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/obstacle.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 71,
+                            "y": 368
+                          },
+                          {
+                            "x": 953,
+                            "y": 368
+                          },
+                          {
+                            "x": 953,
+                            "y": 657
+                          },
+                          {
+                            "x": 71,
+                            "y": 657
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": false,
+          "assetStoreId": "",
+          "name": "cylinderObstacle",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/cylinder-obstacle.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 324,
+                            "y": 289
+                          },
+                          {
+                            "x": 731.5,
+                            "y": 292
+                          },
+                          {
+                            "x": 737,
+                            "y": 738
+                          },
+                          {
+                            "x": 320,
+                            "y": 738
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "adaptCollisionMaskAutomatically": true,
+          "assetStoreId": "",
+          "name": "cubeObstacle",
+          "type": "Sprite",
+          "updateIfNotVisible": false,
+          "variables": [],
+          "effects": [],
+          "behaviors": [
+            {
+              "canBeGrabbed": true,
+              "name": "Platform",
+              "platformType": "NormalPlatform",
+              "type": "PlatformBehavior::PlatformBehavior",
+              "yGrabOffset": 0
+            }
+          ],
+          "animations": [
+            {
+              "name": "",
+              "useMultipleDirections": false,
+              "directions": [
+                {
+                  "looping": false,
+                  "timeBetweenFrames": 0.08,
+                  "sprites": [
+                    {
+                      "hasCustomCollisionMask": true,
+                      "image": "assets/cube-obstacle.png",
+                      "points": [],
+                      "originPoint": {
+                        "name": "origine",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "centerPoint": {
+                        "automatic": true,
+                        "name": "centre",
+                        "x": 0,
+                        "y": 0
+                      },
+                      "customCollisionMask": [
+                        [
+                          {
+                            "x": 235,
+                            "y": 255
+                          },
+                          {
+                            "x": 780,
+                            "y": 255
+                          },
+                          {
+                            "x": 780,
+                            "y": 831
+                          },
+                          {
+                            "x": 235,
+                            "y": 831
+                          }
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "objectsFolderStructure": {
@@ -1966,13 +2108,28 @@
             "objectName": "Ground"
           },
           {
+            "objectName": "tileableFloor"
+          },
+          {
             "objectName": "playerLantern"
           },
           {
             "objectName": "lantern"
           },
           {
+            "objectName": "cubeObstacle"
+          },
+          {
             "objectName": "lanternLight"
+          },
+          {
+            "objectName": "tileableBackground"
+          },
+          {
+            "objectName": "Obstacle"
+          },
+          {
+            "objectName": "cylinderObstacle"
           }
         ]
       },
@@ -2253,7 +2410,7 @@
                 "playerLantern",
                 "player.X()",
                 "player.Y()",
-                ""
+                "\"Player\""
               ]
             },
             {
@@ -2327,6 +2484,89 @@
               ]
             }
           ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "BooleanVariable"
+              },
+              "parameters": [
+                "gameStart",
+                "True",
+                ""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "tileableBackground",
+                "=",
+                "tileableBackground.X() - 50 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "tileableFloor",
+                "=",
+                "tileableFloor.X() - 150 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "cylinderObstacle",
+                "=",
+                "cylinderObstacle.X() - 150 * TimeDelta()"
+              ]
+            },
+            {
+              "type": {
+                "value": "MettreX"
+              },
+              "parameters": [
+                "lantern",
+                "=",
+                "lantern.X() - 150 * TimeDelta()"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [
+            {
+              "type": {
+                "value": "KeyFromTextPressed"
+              },
+              "parameters": [
+                "",
+                "\"s\""
+              ]
+            }
+          ],
+          "actions": [
+            {
+              "type": {
+                "value": "SetBooleanVariable"
+              },
+              "parameters": [
+                "gameStart",
+                "True",
+                ""
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -2363,7 +2603,7 @@
               "doubleParameters": {
                 "alpha": 1,
                 "blue": 1,
-                "brightness": 0.2,
+                "brightness": 1,
                 "contrast": 1,
                 "gamma": 1,
                 "green": 1,
@@ -2376,21 +2616,216 @@
           ]
         },
         {
-          "ambientLightColorB": 128,
-          "ambientLightColorG": 128,
-          "ambientLightColorR": 128,
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
           "camera3DFarPlaneDistance": 10000,
           "camera3DFieldOfView": 45,
           "camera3DNearPlaneDistance": 3,
           "cameraType": "",
-          "followBaseLayerCamera": true,
-          "isLightingLayer": true,
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
           "isLocked": false,
-          "name": "Lighting",
+          "name": "Background",
           "renderingType": "",
           "visibility": true,
           "cameras": [],
-          "effects": []
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Floor",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Enemies",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
+        },
+        {
+          "ambientLightColorB": 200,
+          "ambientLightColorG": 200,
+          "ambientLightColorR": 200,
+          "camera3DFarPlaneDistance": 10000,
+          "camera3DFieldOfView": 45,
+          "camera3DNearPlaneDistance": 3,
+          "cameraType": "",
+          "followBaseLayerCamera": false,
+          "isLightingLayer": false,
+          "isLocked": false,
+          "name": "Player",
+          "renderingType": "",
+          "visibility": true,
+          "cameras": [],
+          "effects": [
+            {
+              "effectType": "Scene3D::HemisphereLight",
+              "name": "3D Ambient Hemisphere Light",
+              "doubleParameters": {
+                "elevation": 40,
+                "intensity": 0.33,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "groundColor": "127;127;127",
+                "skyColor": "255;255;255",
+                "top": "Z+"
+              },
+              "booleanParameters": {}
+            },
+            {
+              "effectType": "Scene3D::DirectionalLight",
+              "name": "3D Sun Light",
+              "doubleParameters": {
+                "distanceFromCamera": 1500,
+                "elevation": 40,
+                "frustumSize": 4000,
+                "intensity": 0.75,
+                "minimumShadowBias": 0,
+                "rotation": 300
+              },
+              "stringParameters": {
+                "color": "255;255;255",
+                "shadowQuality": "medium",
+                "top": "Z+"
+              },
+              "booleanParameters": {
+                "isCastingShadow": true
+              }
+            }
+          ]
         }
       ],
       "behaviorsSharedData": [
